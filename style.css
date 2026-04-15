@@ -1,75 +1,9 @@
-body {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background: #121212;
-  color: #eeeeee;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 40px;
+*{
+  box-sizing: border-box;
+  background: #222;
 }
-
-.main-add-btn {
-  background: #4caf50;
-  font-size: 1.2rem;
-  padding: 10px 25px;
-  margin-bottom: 20px;
-}
-
-button {
-  color: black;
-  text-shadow: 1px 1px 5px white;
-  font-size: 1.2rem;
-  border: none;
-  padding: 8px 15px;
-  margin: 5px;
-  cursor: pointer;
-  border-radius: 4px;
-  transition: opacity 0.2s;
-}
-
-button:hover {
-  opacity: 0.8;
-}
-
-form {
-  background: #1e1e1e;
-  padding: 20px;
-  border-radius: 8px;
-  border: 1px solid #333;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  width: 300px;
-  margin-bottom: 30px;
-}
-
-input {
-  padding: 10px;
-  background: #2b2b2b;
-  border: 1px solid #444;
-  color: white;
-  border-radius: 4px;
-}
-
-ul {
-  padding: 0;
-  width: 100%;
-  max-width: 600px;
-}
-
-li {
-  background: #1e1e1e;
-  border-left: 5px solid #03a9f4;
-  margin-bottom: 15px;
-  padding: 20px;
-  border-radius: 4px;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
-}
-
-span {
-  font-size: 1.1rem;
-  font-weight: bold;
+h1{
+  color: #fff;
+margin-top: 20px;
+margin-left: 40%;
 }
