@@ -2,8 +2,13 @@
   box-sizing: border-box;
   background: #222;
 }
-h1{
+h1,.newbtn{
   color: #fff;
 margin-top: 20px;
 margin-left: 40%;
+}
+.newbtn{
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
 }
