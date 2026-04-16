@@ -80,15 +80,3 @@ console.log(l1.getBookById(b5.id));
 console.table('\n',l1.displayEach());
 console.log(l1.getBookById(b4.id));
 
-const newbtn = document.createElement('button');
-newbtn.classList = "newbtn";
-newbtn.textContent = "New Book";
-newbtn.style.cssText = 'background: white; color: black; box-shadow: 0.5px -0.5px 1px grey';
-
-
-const form = document.createElement('form');
-
-const l = new
-
-
-document.querySelector('body').appendChild(newbtn);
