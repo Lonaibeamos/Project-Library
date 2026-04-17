@@ -9,12 +9,32 @@
 <body>
     <h1>Personal Library</h1>
     <button id="newbtn">New Book</button>
-    <form action="">
-        <div></div>
-        <div></div>
-        <div></div>
+    <form id="bookform">
+        <div>
+            <label for="author: ">author</label>
+            <input type="text" id = "author" required>
+        </div>
+        <div>
+            <label for="title: ">title</label>
+            <input type="text" id = "title" required>
+        </div>
+        <div>
+            <label for="pages: ">pages</label>
+            <input type="number" id="pages" required>
+        </div>
+        <div>
+            <label for="read: ">read</label>
+            <input type="checkbox" id = "read">
+        </div>
+            <button type="submit" id = "submitbtn">Add Book</button>
     </form>
     
-    <script src="script.js" defer></script>
+
+
+    <div class="last">
+
+    </div>  
+        <script src="script.js" defer></script>
+ 
 </body>
 </html>

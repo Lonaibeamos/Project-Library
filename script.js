@@ -1,11 +1,10 @@
 //let crypto = require('crypto');
 class Books{
-    constructor(title, author, read,pages){
+    constructor(author,title, read,pages){
         this.title = title;
         this.author = author;
         this.read = read;
         this.page = pages;
-        this.available = true;
         this.id = crypto.randomUUID();
     }
 }
@@ -59,7 +58,9 @@ displayEach(){
 
 }
 }
- 
+
+
+
 const b1 = new Books('max','pit-bull','not-read',310);
 
 const b2 = new Books('The Hobbit','J.R.R. Tolkien','not-read',328);
@@ -79,4 +80,60 @@ l1.displayEach();
 console.log(l1.getBookById(b5.id));
 console.table('\n',l1.displayEach());
 console.log(l1.getBookById(b4.id));
+
+
+// Grab DOM
+const newbtn = document.querySelector("#newbtn");
+const form = document.querySelector('form');
+const submitbtn = document.querySelector('#submitbtn');
+const author = document.querySelector('#author');
+const title = document.querySelector('#title');
+const reads = document.querySelector('#read');
+const pages = document.querySelector('#pages')
+const last = document.querySelector('.last');
+
+last.style.cssText = "background: blue; color: white; padding: 10px; margin-top: 20px; border-radius: 5px; width: 200px ";
+
+const input = document.querySelectorAll('input');
+//important source code
+const library = new Library();
+
+
+form.style.display = "none";
+
+newbtn.addEventListener('click',() => {
+    let fontDisplay = form.style.display;
+    form.style.display = fontDisplay == "none" ? "grid" : "none";
+    newbtn.textContent = form.style.display === 'none' ? 'New Book' : 'Close Book'
+});
+
+
+submitbtn.addEventListener('click',(e) => {
+    e.preventDefault();
+
+    const book = new Books(
+author.value,title.value,reads.checked,pages.value
+);
+library.addBook(book);
+renderUI();
+})
+
+function renderUI(){
+            last.textContent = "";
+
+    library.books.forEach(book => {
+        const ul = document.createElement('ul');
+        const li = document.createElement('li');
+        li.textContent = 
+        `${book.title} by ${book.author}
+        pages: ${book.page}
+        status: ${book.read ? "read" : "Not-read"} `;
+        ul.appendChild(li);
+        last.append(ul)
+    })
+}
+
+
+
+//renderUI();
 

@@ -7,8 +7,73 @@ h1,.newbtn{
 margin-top: 20px;
 margin-left: 40%;
 }
-.newbtn{
+#newbtn{
+
   padding: 10px;
   border: none;
   border-radius: 5px;
+  margin-top: 20px;
+margin-left: 45%;
+background: wheat;
+} 
+#newbtn:active{
+  box-shadow: 0.5px 0.5px 5px lightblue;
+}
+
+#bookform{
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+  width: 80%;
+  margin: 20px auto;
+ 
+}
+
+form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+form>div{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+div > label{
+  color: #fff;
+  margin-bottom: 5px;
+}
+input{
+ 
+  padding: 10px;
+  border: none;
+  background: white;
+  border-radius: 5px; 
+}
+
+div:nth-child(4) > input{
+  width: 50%;
+  height: 40px;
+
+}
+
+#bookform{
+}
+
+button:last-child{
+  background: wheat;
+  border: none;
+  border-radius: 5px;
+  padding: 10px;
+  margin-top: 10px;
+  position: relative;
+  left: 88%;
+  width: 100px;
+}
+
+button:last-child:active{
+    box-shadow: 0.5px 0.5px 5px lightblue;
 }
